@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tasnim Hmida</title>
+<meta name="claude:search" content="Portfolio site of a Flutter mobile developer. Opens on a phone with an incoming call that visitors can answer, then shows each iOS and Android app with store screenshots on a dark night background with cyan and violet glow and a moving network of points, a playable notification speed race, skills, experience and contact details. Also called a personal website or developer portfolio.">
+<meta name="theme-color" content="#070b18">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;700&family=Unbounded:wght@600;800&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#070b18;--ink:#e9eef8;--soft:#a3b1cc;--card:#0e1628d9;--line:#ffffff1f;--g:linear-gradient(100deg,#22d3ee,#818cf8 55%,#c084fc)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px;background:var(--bg)}
+body{margin:0;color:var(--ink);font:17px/1.55 "Familjen Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px);overflow:clip}.in{max-width:1160px;margin:auto}
+h1,h2,h3,p,ul{margin:0}h1,h2,h3{font-family:Unbounded,"Familjen Grotesk",sans-serif;line-height:1.08}
+h2{font-size:clamp(28px,4.4vw,48px);margin-bottom:14px}h3{font-size:20px;margin-bottom:8px}
+a{color:inherit;text-underline-offset:4px}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.btn{display:inline-block;border:0;border-radius:999px;padding:12px 24px;font-weight:700;text-decoration:none;transition:transform .2s}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 34px #818cf880}
+.gt{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:sheen 6s ease-in-out infinite alternate}@keyframes sheen{to{background-position:100% 0}}
+#net{position:fixed;inset:0;width:100%;height:100%;z-index:-1}#pg{position:fixed;z-index:9;top:0;left:0;height:3px;width:100%;background:var(--g);transform-origin:0 0;transform:scaleX(0)}
+.card{background:radial-gradient(420px circle at var(--mx,-400px) var(--my,-400px),#818cf83b,transparent 70%),var(--card);border:1px solid var(--line);border-radius:28px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="net" aria-hidden="true"></canvas><div id="pg"></div>
+<style>
+.top{position:relative;overflow-x:clip}nav{position:sticky;top:12px;z-index:5;display:flex;gap:2px clamp(12px,2.6vw,28px);width:fit-content;max-width:calc(100% - 24px);margin:12px auto;padding:3px 24px;font-weight:500;background:#0b1222e6;border:1px solid var(--line);border-radius:999px;overflow-x:auto;white-space:nowrap}nav a{line-height:44px;text-decoration:none;flex:none}@media(max-width:480px){nav{font-size:15px;gap:13px;padding:2px 16px}}nav a:hover{color:#67e8f9}
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:center;max-width:1290px;margin:auto;padding:8px max(5vw,16px) 56px}
+h1{font-size:clamp(38px,7.4vw,92px);font-weight:800;letter-spacing:-.03em;margin-bottom:20px}h1 span{display:block;animation:up .7s cubic-bezier(.2,1.4,.4,1) backwards}h1 span+span{animation:up .7s .12s cubic-bezier(.2,1.4,.4,1) backwards,sheen 6s ease-in-out infinite alternate}
+.hero p{font-size:20px;max-width:24em;margin-bottom:24px}.dark{background:var(--g);color:#070b18;margin:0 14px 12px 0}
+.blob{position:absolute;right:2%;top:6%;width:min(46vw,620px);aspect-ratio:1;background:radial-gradient(circle,#4f6bff8c,#7c3aed4d 42%,transparent 68%);animation:glow 6s ease-in-out infinite alternate;pointer-events:none}@keyframes glow{to{transform:scale(1.14) translateY(20px)}}
+.ph:hover{animation-play-state:paused}.til{perspective:1000px}.tl{transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,-10deg));transition:transform .25s ease-out}
+.ph{position:relative;width:min(100%,290px);margin:auto;aspect-ratio:9/18.6;background:linear-gradient(145deg,#4a5678,#141c33 40%,#2a3557);border-radius:44px;padding:9px;box-shadow:0 40px 90px #000a,0 0 70px #6366f166;transform:rotate(4deg);animation:float 5s ease-in-out infinite alternate}
+.sc{position:relative;height:100%;border-radius:35px;overflow:hidden;background:#10264d;color:#fff}.sc>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.call{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;text-align:center;padding:30px 16px 22px;background:linear-gradient(#070b18b8,#070b1800 26%,#070b1800 52%,#070b18f2 82%)}
+.call b{display:block;font:600 19px Unbounded,sans-serif}.call small{font-size:15px}.bt{display:flex;justify-content:space-around}.bt button{background:none;border:0;color:#fff;font-size:14px;min-width:84px}.bt i{display:grid;place-items:center;width:58px;height:58px;margin:0 auto 5px;border-radius:50%;background:#d9364f;transition:transform .2s}.bt button:hover i{transform:scale(1.1)}.bt .ok i{background:#1f9d57;animation:ring 1.5s infinite}.bt svg{width:28px;fill:#fff}.bt .no svg{transform:rotate(135deg)}
+.chat{position:absolute;inset:0;background:#0b1222;color:#e9eef8;padding:26px 14px 16px;display:none;flex-direction:column;gap:9px;font-size:15px;line-height:1.35}.chat header{display:flex;gap:9px;align-items:center;font-weight:700;margin-bottom:4px}.chat header img{width:42px;height:42px;border-radius:50%;object-fit:cover;object-position:50% 38%}
+.chat p{font-size:15px;margin:0;background:#1b2745;border-radius:16px 16px 16px 4px;padding:9px 12px;animation:pop .4s cubic-bezier(.2,1.6,.4,1) backwards}.chat p:nth-of-type(2){animation-delay:.6s}.chat p:nth-of-type(3){animation-delay:1.3s}.chat .btn{margin-top:auto;background:var(--g);color:#070b18;text-align:center;animation:pop .4s 2s backwards}
+.on .chat{display:flex}.on .call{display:none}.miss{animation:shake .4s}
+@keyframes up{from{transform:translateY(40px) rotate(3deg)}}@keyframes pop{from{transform:scale(.4);opacity:0}}@keyframes float{to{transform:rotate(1deg) translateY(-12px)}}@keyframes morph{to{border-radius:58% 42% 42% 58%/44% 58% 42% 56%;transform:rotate(24deg)}}@keyframes ring{to{box-shadow:0 0 0 20px #1f9d5700}from{box-shadow:0 0 0 0 #1f9d57}}@keyframes shake{25%{transform:rotate(-4deg)}50%{transform:rotate(9deg)}75%{transform:rotate(-2deg)}}
+@media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr)}.blob{width:100%;right:0;top:40%}.ph{width:260px}}
+</style>
+<nav aria-label="Sections"><a href="#apps">Apps</a><a href="#more">More work</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<header class="top"><div class="blob"></div>
+
+<div class="hero"><div><h1><span>Tasnim</span><span class="gt">Hmida</span></h1>
+<p>I build iOS and Android apps with Flutter: 8 delivered in 4 years, for taxis, football clubs, restaurants, sellers and patients.</p>
+<a class="btn dark" href="#apps">See the apps</a><a href="#contact"><b>Contact me</b></a></div>
+<div class="til"><div class="tl" id="tl"><div class="ph" id="ph"><div class="sc"><img src="me.jpg" alt="Tasnim Hmida smiling in a graduation cap">
+<div class="call"><div><b>Tasnim Hmida</b><small id="st" role="status">Incoming video call</small></div>
+<div class="bt"><button class="no" id="no"><i><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11 11 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.250.2 2.450.57 3.570a1 1 0 0 1-.25 1z"/></svg></i>Decline</button><button class="ok" id="ok"><i><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11 11 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.250.2 2.450.57 3.570a1 1 0 0 1-.25 1z"/></svg></i>Accept</button></div></div>
+<div class="chat"><header><img src="me.jpg" alt="">Tasnim</header><p>Hi, thanks for picking up!</p><p>I built real call screens like this one for LinkeFoot, with WebRTC, CallKit and Swift.</p><p>Want to see what else I have made?</p><a class="btn" href="#apps">Show me the apps</a></div>
+</div></div></div></div></div></header>
+
+<style>
+.band.app{padding-block:14px}.app .in{padding:clamp(22px,4vw,52px);overflow:clip;position:relative;isolation:isolate}.app .in::before{content:"";position:absolute;z-index:-1;width:70%;aspect-ratio:1;right:-12%;top:-20%;background:radial-gradient(circle,var(--c),transparent 66%);opacity:.5}.app:nth-of-type(even) .in::before{right:auto;left:-12%}.app .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}.app:nth-of-type(even) .tx{order:2}
+.app p{font-size:19px;margin-bottom:14px}.app ul{padding-left:20px;margin-bottom:22px}.app li{margin-bottom:6px}
+.fan{display:flex;justify-content:center;padding:16px 0}.fan img{width:44%;max-width:236px;border-radius:24px;box-shadow:0 18px 40px #0005;transition:transform .45s cubic-bezier(.2,1.4,.4,1);transform:rotate(var(--r)) translateY(var(--y))}.fan img+img{margin-left:-13%}.fan img:nth-child(1){--r:-9deg;--y:18px}.fan img:nth-child(2){--r:0deg;--y:-6px;z-index:1}.fan img:nth-child(3){--r:9deg;--y:18px}.fan.two img:nth-child(2){--r:7deg;--y:10px}
+.fan:hover img:nth-child(1){--r:-15deg}.fan:hover img:nth-child(3),.fan.two:hover img:nth-child(2){--r:15deg}.fan img:hover{z-index:2;transform:rotate(0) translateY(-22px) scale(1.06)}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.fan{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 45%}@keyframes rise{from{transform:translateY(110px) rotate(5deg) scale(.86)}}}}
+.taxi{--c:#f9c22e;--t:#fcd34d}.lf{--c:#7c5cff;--t:#b7a5ff}.chi{--c:#6f9a5b;--t:#b5d8a4}.bor{--c:#f58a2e;--t:#fdba74}.app h2{color:var(--t)}.app .btn{background:var(--t);color:#070b18}.app .btn:hover{box-shadow:0 10px 34px var(--c)}
+.race{grid-column:1/-1;border-top:1px solid #fcd34d66;padding-top:26px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px 40px;align-items:center}.race h3{color:#f9c22e}.race p{font-size:17px;margin:0 0 14px;max-width:20em}
+.ln{margin:10px 0}.ln div{height:46px;background:#ffffff14;border-radius:23px;position:relative}.ln svg{position:absolute;top:3px;left:calc(100% - 74px);width:70px}.ln b{font-size:22px}.go .ln svg{animation:drive 2.5s linear}.go .ln+.ln svg{animation-duration:.4s}@keyframes drive{from{left:4px}}
+@media(max-width:680px){.app .in,.race{grid-template-columns:minmax(0,1fr)}.app:nth-of-type(even) .tx{order:0}}
+</style>
+<main>
+<section class="band app taxi" id="apps"><div class="in card"><div class="tx"><h2>Tjik Taxi</h2><p>Taxi booking, with one app for clients and one for drivers.</p><ul><li>Rebuilt an unstable app as 2 modular Flutter apps</li><li>Live matching with Socket.IO and GPS tracking on the map</li><li>Voice walkie-talkie between dispatchers and drivers, with LiveKit and Kotlin</li></ul><a class="btn y" href="https://apps.apple.com/tn/app/tjik-taxi-client/id6744241983">Open on the App Store</a></div>
+<div class="fan"><img src="taxi1.jpg" alt="Tjik Taxi screen for saving an address on the map"><img src="taxi2.jpg" alt="Tjik Taxi screen searching for a taxi"><img src="taxi3.jpg" alt="Tjik Taxi menu screen"></div>
+<div class="race" id="race"><div><h3>How fast is 0.4 seconds?</h3><p>Time for a driver to receive a notification, before and after my work.</p><button class="btn y" id="run">Start the race</button></div>
+<div><div class="ln"><b>2.5 s</b> before<div><svg viewBox="0 0 70 40"><path d="M6 28V20l10-3 8-9h20l10 9 11 3v8z" fill="#a39c88"/><path d="M27 11h8v7H21zM38 11h5l6 7H38z" fill="#27241c"/><circle cx="19" cy="29" r="6" fill="#111"/><circle cx="52" cy="29" r="6" fill="#111"/></svg></div></div><div class="ln"><b>0.4 s</b> after<div><svg viewBox="0 0 70 40"><path d="M6 28V20l10-3 8-9h20l10 9 11 3v8z" fill="#f9c22e"/><path d="M27 11h8v7H21zM38 11h5l6 7H38z" fill="#27241c"/><rect x="29" y="3" width="11" height="5" fill="#fff"/><circle cx="19" cy="29" r="6" fill="#111"/><circle cx="52" cy="29" r="6" fill="#111"/></svg></div></div></div></div></div></section>
+<section class="band app lf"><div class="in card"><div class="tx"><h2>LinkeFoot</h2><p>A football network where players, clubs and agents each get their own experience.</p><ul><li>Built in a team of 2 developers, with 120+ REST endpoints</li><li>Chat and video calls with WebRTC and CallKit</li><li>Stripe payments and an in-app wallet</li></ul><a class="btn w" href="https://apps.apple.com/tn/app/linkefoot/id6476977185">Open on the App Store</a></div>
+<div class="fan"><img src="lf1.jpg" alt="LinkeFoot welcome screen"><img src="lf3.jpg" alt="LinkeFoot profile menu"><img src="lf2.jpg" alt="LinkeFoot sign-up form"></div></div></section>
+<section class="band app chi"><div class="in card"><div class="tx"><h2>Chichkhan</h2><p>Food and coffee ordering for a lounge.</p><ul><li>Delivery or pickup, promo codes and several payment methods</li><li>The menu stays available offline</li><li>French, Arabic and English</li></ul><a class="btn w" href="https://apps.apple.com/tn/app/chichkhan/id6739497127">Open on the App Store</a></div>
+<div class="fan two"><img src="chi1.jpg" alt="Chichkhan menu with dishes and add to cart buttons"><img src="chi2.jpg" alt="Several Chichkhan screens, from menu to order"></div></div></section>
+<section class="band app bor"><div class="in card"><div class="tx"><h2>Boritos</h2><p>Same codebase as Chichkhan, completely different look.</p><ul><li>A second brand from one white-label project</li><li>1,000+ downloads</li><li>Published on the App Store and Play Store</li></ul><a class="btn k" href="https://apps.apple.com/tn/app/boritos/id6737513433">Open on the App Store</a></div>
+<div class="fan two"><img src="bor2.jpg" alt="Boritos menu categories"><img src="bor1.jpg" alt="Boritos menu and cart screens"></div></div></section>
+
+<style>
+.gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}.gr article{padding:26px;display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:18px;align-items:center;transition:transform .3s cubic-bezier(.2,1.4,.4,1)}.gr article:hover{transform:translateY(-6px);border-color:#818cf8}.gr img,.gr svg{width:100%;border-radius:20px}
+.gr .b i{display:block;height:24px;border-radius:12px 12px 12px 3px;background:#22d3ee;margin:7px 0;animation:type 3.6s infinite}.gr .b i:nth-child(2){margin-left:26px;background:#a78bfa;border-radius:12px 12px 3px;animation-delay:.5s}.gr .b i:nth-child(3){width:70%;animation-delay:1s}@keyframes type{0%,12%{transform:scale(.7)}22%,100%{transform:none}}
+@media(max-width:760px){.gr{grid-template-columns:minmax(0,1fr)}}@media(max-width:420px){.gr article{grid-template-columns:minmax(0,1fr) 84px;padding:20px}}
+</style>
+<section class="band" id="more"><div class="in"><h2><span class="gt">More work</span></h2><div class="gr">
+<article class="card"><div><h3>Intermed</h3>Healthcare app for patients and providers: 16 modules, 74 REST endpoints, real-time care requests and ClicToPay payments.</div><img src="intermed.png" alt="Intermed Santé logo"></article>
+<article class="card"><div><h3>Messaggera</h3>A chat plugin added to a Flutter app with 1 widget. It took less than a day to integrate into an existing project. <a href="https://messaggera.com">messaggera.com</a></div><div class="b" aria-hidden="true"><i></i><i></i><i></i></div></article>
+<article class="card"><div><h3>Savane Seller</h3>Back-office app for sellers: catalog, orders, commissions and QR codes, in 5 languages.</div><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" fill="#fff"/><path d="M12 12h28v28H12zM60 12h28v28H60zM12 60h28v28H12z" fill="none" stroke="#141c33" stroke-width="6"/><path d="M21 21h10v10H21zM69 21h10v10H69zM21 69h10v10H21zM48 14h6v14h-6zM48 48h14v8H48zM70 48h18v6H70zM48 64h8v24h-8zM64 64h10v10H64zM80 62h8v14h-8zM66 80h22v8H66zM14 48h22v6H14z" fill="#141c33"/></svg></article>
+<article class="card"><div><h3>SoftyCalendar</h3>Internal company alternative to Google Calendar: web app in React, API in NestJS and a mobile app, built in 3 months with AI coding tools.</div><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" fill="#fff"/><rect width="100" height="24" fill="#6366f1"/><g fill="#d5e7fb"><path d="M10 34h16v14H10zM32 34h16v14H32zM54 34h16v14H54zM76 34h14v14H76zM10 54h16v14H10zM54 54h16v14H54zM76 54h14v14H76zM10 74h16v14H10zM32 74h16v14H32zM76 74h14v14H76z"/></g><path d="M32 54h16v14H32z" fill="#141c33"/><path d="M54 74h16v14H54z" fill="#f9b52e"/></svg></article>
+</div></div></section>
+
+<style>
+.tg{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px}.tg b{flex:0 0 100%;color:#67e8f9;font-size:20px}.tg span{border-radius:999px;padding:7px 17px;background:#141f3a;border:1px solid var(--line);transition:transform .25s cubic-bezier(.2,1.8,.4,1),background .2s}.tg span:hover{transform:translateY(-6px);background:#6366f1}.cols{columns:2;column-gap:56px;margin-top:28px}.tg{break-inside:avoid}@media(max-width:680px){.cols{columns:1}}
+.xp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px 56px}.xp div{margin-top:22px}.xp small{color:var(--soft);font-size:15px;display:block}.xp strong{font-size:20px}@media(max-width:680px){.xp{grid-template-columns:minmax(0,1fr)}}
+.ct .in{padding:clamp(24px,4vw,52px);background:linear-gradient(120deg,#155e75cc,#3730a3cc 55%,#6b21a8cc);border:1px solid var(--line);border-radius:28px}.ct .in{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:32px;align-items:center}.ct p{font-size:21px;margin-bottom:12px;overflow-wrap:anywhere;font-weight:500}.ct img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 32%;border-radius:46% 54% 60% 40%/50% 42% 58% 50%;animation:morph 9s ease-in-out infinite alternate}.ct img{animation-name:mo2}@keyframes mo2{to{border-radius:58% 42% 42% 58%/44% 58% 42% 56%}}@media(max-width:680px){.ct .in{grid-template-columns:minmax(0,1fr)}.ct img{width:180px}}
+</style>
+<section class="band sk" id="skills"><div class="in"><h2><span class="gt">Skills</span></h2><div class="cols" id="tags"></div></div></section>
+<section class="band" id="experience"><div class="in xp">
+<section><h2>Experience</h2><div><strong>Flutter Developer, Softylines</strong><small>November 2022 to December 2026, alongside my studies</small>Designed and delivered apps from first architecture to store release, in teams of 1 to 3 developers.</div><div><strong>Design Trainer, Softy Skills</strong><small>July to August 2025</small>Taught design fundamentals, Figma and Canva.</div></section>
+<section><h2>Studies</h2><div><strong>Professional master’s, DevOps and Site Reliability Engineering</strong><small>Horizon School of Digital Technologies, expected July 2027</small>Online evening classes, compatible with full-time work.</div><div><strong>Bachelor’s degree, Software Engineering and Information Systems</strong><small>Horizon School of Digital Technologies, October 2025</small></div></section>
+</div></section>
+</main>
+<footer class="band ct" id="contact"><div class="in"><div><h2>Your turn to call</h2><p>I am available full-time, for remote work or for jobs in Tunisia and abroad.</p><p><a href="mailto:hmidatasnim6@gmail.com">hmidatasnim6@gmail.com</a></p><p><a href="https://www.linkedin.com/in/tasnim-hmida-6a645425b">linkedin.com/in/tasnim-hmida-6a645425b</a></p><p>Sousse, Tunisia. I speak Arabic, French and English.</p></div><img src="me.jpg" alt=""></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i);
+const S={Mobile:['Flutter','Dart','Kotlin','Swift','App Store','Play Store','Figma'],'Real-time':['Socket.IO','WebRTC','LiveKit','CallKit','Firebase Cloud Messaging','OneSignal'],Architecture:['Clean Architecture','BLoC','Provider','GetIt','Injectable'],'Payments and maps':['Stripe','ClicToPay','Google Maps','flutter_map','OSRM'],'Data and security':['REST APIs','SQLite','Hive','JWT','AES encryption'],'DevOps and quality':['Docker','GitLab CI/CD','Git','Unit tests','Code review','Crashlytics']};
+$('tags').innerHTML=Object.entries(S).map(([k,v])=>`<div class="tg"><b>${k}</b>${v.map(x=>`<span>${x}</span>`).join('')}</div>`).join('');
+const again=(e,c)=>{e.classList.remove(c);void e.offsetWidth;e.classList.add(c)};
+$('ok').onclick=()=>{$('ph').classList.add('on');$('ph').querySelector('.chat .btn').focus({preventScroll:true})};
+$('no').onclick=()=>{$('st').textContent='Missed call. Try again?';again($('ph'),'miss')};
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches,fine=matchMedia('(pointer:fine)').matches;
+const prog=()=>{const h=document.documentElement;$('pg').style.transform=`scaleX(${h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight)})`};addEventListener('scroll',prog,{passive:true});prog();
+let mx=-999,my=-999;
+addEventListener('pointermove',e=>{if(!fine)return;mx=e.clientX;my=e.clientY;if(!still){$('tl').style.setProperty('--ry',(mx/innerWidth-.5)*34+'deg');$('tl').style.setProperty('--rx',(.5-my/innerHeight)*20+'deg')}const c=e.target.closest?.('.card');if(c){const b=c.getBoundingClientRect();c.style.setProperty('--mx',mx-b.left+'px');c.style.setProperty('--my',my-b.top+'px')}},{passive:true});
+const cv=$('net'),x=cv.getContext('2d');let W,H,P=[];
+const size=()=>{const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;x.setTransform(d,0,0,d,0,0);const n=Math.min(70,Math.round(W*H/17000));P=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,a:(Math.random()-.5)*.35,b:(Math.random()-.5)*.35}))};
+const draw=()=>{x.clearRect(0,0,W,H);let g=x.createRadialGradient(W*.85,H*.75,0,W*.85,H*.75,W*.6);g.addColorStop(0,'#4338ca55');g.addColorStop(1,'#4338ca00');x.fillStyle=g;x.fillRect(0,0,W,H);g=x.createRadialGradient(0,H*.2,0,0,H*.2,W*.5);g.addColorStop(0,'#0e749040');g.addColorStop(1,'#0e749000');x.fillStyle=g;x.fillRect(0,0,W,H);
+P.forEach((p,i)=>{p.x=(p.x+p.a+W)%W;p.y=(p.y+p.b+H)%H;for(let j=i+1;j<P.length;j++){const q=P[j],d=Math.hypot(p.x-q.x,p.y-q.y);if(d<130){x.strokeStyle=`rgba(129,140,248,${.42*(1-d/130)})`;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}const m=Math.hypot(p.x-mx,p.y-my);if(m<190){x.strokeStyle=`rgba(34,211,238,${.75*(1-m/190)})`;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(mx,my);x.stroke()}x.fillStyle='#67e8f9';x.beginPath();x.arc(p.x,p.y,1.7,0,7);x.fill()})};
+size();draw();let ow=innerWidth,oh=innerHeight;addEventListener('resize',()=>{if(innerWidth===ow&&Math.abs(innerHeight-oh)<130)return;ow=innerWidth;oh=innerHeight;size();draw()});
+if(!still){const loop=()=>{if(!document.hidden)draw();requestAnimationFrame(loop)};requestAnimationFrame(loop)}
+$('run').onclick=()=>{again($('race'),'go');$('run').textContent='Race again'};
+}
+</script>
+</body></html>
